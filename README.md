@@ -1,5 +1,13 @@
 # MCD2 Autosplitter
 
+## Kurzüberblick
+
+LiveSplit-Autosplitter für Minecraft Dungeons II auf PC. Das ASL-Skript startet und splittet den Timer und berücksichtigt Ladezeiten. Layout und Any%-Splits liegen bei.
+
+- **Benutzung.** Das [Release-Archiv](https://github.com/Fylexxy/mcd2-autosplitter/releases/latest/download/MCD2-Autosplitter.zip) entpacken. Skript und `asl-help` in den LiveSplit-Ordner `Components` legen und Layout und Splits importieren. Die einzelnen Schritte stehen unten.
+- **Build und Prüfung.** Kein Build nötig. `python -m unittest discover -s tests` prüft die LiveSplit-Dateien und ihre Verweise.
+- **Status.** Für LiveSplit unter Windows mit Minecraft Dungeons II. Die Laufzeit braucht Spiel und LiveSplit.
+
 LiveSplit autosplitter and load remover for **Minecraft Dungeons II** on PC (Steam or Xbox app).
 
 ### [⬇ Download the latest version](https://github.com/Fylexxy/mcd2-autosplitter/releases/latest/download/MCD2-Autosplitter.zip)

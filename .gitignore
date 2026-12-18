@@ -1,0 +1,8 @@
+# Lokale Entwicklungsdateien und Build-Ausgaben
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+/MCD2-Autosplitter.zip
